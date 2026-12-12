@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm adzni</h1>
-<h3 align="center">A passionate frontend developer from spain:</h3>
+<h3 align="center">A passionate frontend developer and beginner reverse engineer from spain:</h3>
 
 - 🔭 I’m currently working on **wayra**
 
