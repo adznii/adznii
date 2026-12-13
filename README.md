@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm adzni</h1>
 <h3 align="center">A passionate frontend developer and beginner reverse engineer from spain:</h3>
 
-- 🔭 I’m currently working on **wayra**
+- 🔭 I’m currently working on **wedjat**
 
 - 📫 How to reach me **krqq050@gmail.com**
 
